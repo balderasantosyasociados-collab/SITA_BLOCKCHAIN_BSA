@@ -1,0 +1,23 @@
+{
+  "politica": "Registro inmutable no borrable de errores y mejoras",
+  "reportesErroresMejoras": [
+    {
+      "id": "fb-init-01",
+      "tipo": "Error del Sistema",
+      "moduloAfectado": "GitHub / Sincronización de Repositorio",
+      "titulo": "Error al hacer push: cuenta @licpedrobaldera-collab sin acceso a repo de @balderasantosyasociados",
+      "descripcion": "Failed to push commit to GitHub: You are signed in as @licpedrobaldera-collab, which does not have access to this repository (owned by @balderasantosyasociados).",
+      "reportadoPorNombre": "Lic. Pedro Baldera",
+      "reportadoPorEmail": "licpedrobaldera@gmail.com",
+      "reportadoPorRol": "ADMIN_DEVELOPER",
+      "fechaReporte": "2026-12-01 06:35",
+      "estado": "Solución Real Aplicada",
+      "solucionReal": "Cambiar cuenta en GitHub (Switch Account) a @balderasantosyasociados o agregar a @licpedrobaldera-collab como colaborador con permiso Write/Admin en Settings > Collaborators del repositorio.",
+      "resueltoPor": "balderasantosyasociados@gmail.com",
+      "fechaSolucion": "2026-12-01 06:36",
+      "blockchainHash": "9f8e7d6c5b4a3210fedcba9876543210abcdef0123456789abcdef0123456789",
+      "inmutableNoBorrable": true
+    }
+  ],
+  "solicitudesAcceso": []
+}

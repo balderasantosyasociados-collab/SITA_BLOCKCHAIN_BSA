@@ -1,0 +1,27 @@
+=============================================================================
+SITA-BLOCKCHAIN - SISTEMA INTEGRAL DE TRAZABILIDAD DE AUDITORÍAS CON BLOCKCHAIN
+FIRMA CONSULTORA & AUDITORÍA FORENSE: BALDERA SANTOS Y ASOCIADOS
+=============================================================================
+
+DATOS DEL DESARROLLADOR Y ARQUITECTO PRINCIPAL:
+-----------------------------------------------------------------------------
+Desarrollador Principal: Lic. Pedro Baldera
+Rol Institucional:        Arquitecto de Software & Auditor Forense Senior
+Teléfono / Contacto:     1-829-771-7390
+Correo Electrónico:      licpedrobaldera@gmail.com
+Ubicación / Jurisdicción: Santo Domingo, República Dominicana
+
+DESCRIPCIÓN DE LA PLATAFORMA:
+-----------------------------------------------------------------------------
+Plataforma de Auditoría Gubernamental y Forense con trazabilidad inmutable
+en Blockchain Hyperledger Fabric, Inteligencia Artificial Gemini para análisis
+normativo de normas ISSAI 100/200/300/400, Ley 10-04, Ley 340-06 y Ley 126-02.
+
+CARPETA AUTOMÁTICA Y TRAZABILIDAD:
+-----------------------------------------------------------------------------
+Cada hallazgo e informe cuenta con histórico de versiones auditables,
+hashes criptográficos SHA-256 / SHA-512 y sellos de tiempo RFC 3161.
+
+Fecha de Exportación:    1/12/2026, 11:05:42 a. m.
+Bloques en Ledger:       1
+=============================================================================

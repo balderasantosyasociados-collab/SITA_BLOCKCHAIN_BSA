@@ -1,0 +1,138 @@
+{
+  "programa": "Módulos de la Academia Blockchain para Gobiernos",
+  "modulos": [
+    {
+      "id": "mod-1",
+      "codigo": "MÓDULO 1",
+      "titulo": "Fundamentos de Blockchain y la Inteligencia Artificial",
+      "subtitulo": "Bases tecnológicas DLT, tokenización, DeFi, gobernanza normativa, evolución Web3 y convergencia IA + Blockchain.",
+      "resumenDuracion": "6 clases grabadas | 25 min cada una | ~2.5 horas",
+      "totalClases": 6,
+      "totalHoras": "~2.5 horas",
+      "objetivoGeneral": "Dotar a auditores gubernamentales, funcionarios públicos y consultores de los fundamentos criptográficos, económicos, regulatorios y de inteligencia artificial necesarios para fiscalizar y diseñar plataformas DLT en el sector público."
+    },
+    {
+      "id": "mod-2",
+      "codigo": "MÓDULO 2",
+      "titulo": "Blockchain en Todos los Sectores",
+      "subtitulo": "Marco de decisión en políticas públicas, identidad digital soberana, pagos digitales, cadenas de suministro y resiliencia climática.",
+      "resumenDuracion": "5 clases grabadas | 25-40 min cada una | ~2.5 horas",
+      "totalClases": 5,
+      "totalHoras": "~2.5 horas",
+      "objetivoGeneral": "Aplicar el marco de decisión institucional para evaluar cuándo y cómo desplegar redes Blockchain permisionadas y públicas en sectores estratégicos del Estado con trazabilidad auditable 100/100."
+    }
+  ],
+  "clases": [
+    {
+      "id": "m1-c1",
+      "moduloId": "mod-1",
+      "numero": 1,
+      "titulo": "Introducción a Blockchain y la Tecnología de Registro Distribuido (DLT)",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": true,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m1-c2",
+      "moduloId": "mod-1",
+      "numero": 2,
+      "titulo": "Introducción a la Tokenización y los Activos Digitales",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m1-c3",
+      "moduloId": "mod-1",
+      "numero": 3,
+      "titulo": "Introducción a los Mercados de Criptomonedas y las Finanzas Descentralizadas (DeFi)",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m1-c4",
+      "moduloId": "mod-1",
+      "numero": 4,
+      "titulo": "Gobernanza y Regulación de Blockchain",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m1-c5",
+      "moduloId": "mod-1",
+      "numero": 5,
+      "titulo": "Internet: Antes, Ahora y Después (Web1, Web2, Web2.5 y Web3)",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m1-c6",
+      "moduloId": "mod-1",
+      "numero": 6,
+      "titulo": "Introducción a la Inteligencia Artificial y la Integración entre IA y Blockchain",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m2-c1",
+      "moduloId": "mod-2",
+      "numero": 1,
+      "titulo": "Blockchain en Todos los Sectores: Fundamentos y Marco de Decisión para la Implementación de Políticas Públicas",
+      "duracion": "35 min",
+      "duracionMinutos": 35,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m2-c2",
+      "moduloId": "mod-2",
+      "numero": 2,
+      "titulo": "Blockchain para la Gobernanza y la Identidad Digital",
+      "duracion": "30 min",
+      "duracionMinutos": 30,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m2-c3",
+      "moduloId": "mod-2",
+      "numero": 3,
+      "titulo": "Blockchain para los Pagos Digitales y la Inclusión Financiera",
+      "duracion": "30 min",
+      "duracionMinutos": 30,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m2-c4",
+      "moduloId": "mod-2",
+      "numero": 4,
+      "titulo": "Blockchain para la Gestión de la Cadena de Suministro",
+      "duracion": "30 min",
+      "duracionMinutos": 30,
+      "completada": false,
+      "evaluacionAprobada": false
+    },
+    {
+      "id": "m2-c5",
+      "moduloId": "mod-2",
+      "numero": 5,
+      "titulo": "Blockchain para la Resiliencia Climática",
+      "duracion": "25 min",
+      "duracionMinutos": 25,
+      "completada": false,
+      "evaluacionAprobada": false
+    }
+  ],
+  "certificadoBlockchain": null
+}

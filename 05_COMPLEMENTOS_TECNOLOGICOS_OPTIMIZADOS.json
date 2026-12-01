@@ -1,0 +1,68 @@
+[
+  {
+    "id": "plug-01",
+    "nombre": "Detector Forense de Fraccionamiento de Compras (Ley 340-06)",
+    "version": "v3.2.0",
+    "categoria": "Auditoría Forense",
+    "descripcion": "Analiza patrones temporales y correlaciones entre órdenes de compras menores emitidas a los mismos beneficiarios finales para alertar elusión de licitaciones públicas.",
+    "activo": true,
+    "ultima_actualizacion": "2025-06-10",
+    "mejora_ia": "Umbrales dinámicos calibrados con catálogo oficial de precios de la DGCP.",
+    "impacto": "Crítico"
+  },
+  {
+    "id": "plug-02",
+    "nombre": "Conector Transaccional SIGEF & Comprobantes Electrónicos e-CF",
+    "version": "v2.1.4",
+    "categoria": "Interoperabilidad DGCP",
+    "descripcion": "Cotejo automatizado entre números de comprobantes fiscales (e-CF de la DGII) y libramientos procesados en el Sistema Integrado de Gestión Financiera.",
+    "activo": true,
+    "ultima_actualizacion": "2025-05-22",
+    "mejora_ia": "Detección en tiempo real de facturas apócrifas o duplicadas entre instituciones.",
+    "impacto": "Alto"
+  },
+  {
+    "id": "plug-03",
+    "nombre": "Bóveda Criptográfica X.509 INDOTEL & Sellado Temporal RFC 3161",
+    "version": "v4.0.1",
+    "categoria": "Seguridad Zero Trust",
+    "descripcion": "Custodia inmutable de evidencias con cálculo dual SHA-256 / SHA-512 y estampado de firma digital cualificada según la Ley No. 126-02.",
+    "activo": true,
+    "ultima_actualizacion": "2025-06-15",
+    "mejora_ia": "Verificación en línea de listas de revocación de certificados (CRL / OCSP).",
+    "impacto": "Crítico"
+  },
+  {
+    "id": "plug-04",
+    "nombre": "Motor Predictivo de Riesgos COSO / ISSAI con Gemini AI Developer",
+    "version": "v5.0.0",
+    "categoria": "Motor IA Gemini",
+    "descripcion": "Calcula matrices automáticas de probabilidad e impacto, ponderando la severidad patrimonial y sugiriendo controles internos compensatorios.",
+    "activo": true,
+    "ultima_actualizacion": "2025-06-18",
+    "mejora_ia": "Calibración automática con fallos históricos y resoluciones de la CCRD.",
+    "impacto": "Estratégico"
+  },
+  {
+    "id": "plug-05",
+    "nombre": "Módulo de Protección de Datos Personales (Ley 172-13) & ISO 27701",
+    "version": "v2.0.0",
+    "categoria": "Cumplimiento Normativo",
+    "descripcion": "Anonimización y enmascaramiento de datos sensibles de beneficiarios y ciudadanos en informes de consulta pública.",
+    "activo": true,
+    "ultima_actualizacion": "2025-06-01",
+    "mejora_ia": "Enmascaramiento algorítmico de cédulas y datos patrimoniales no públicos.",
+    "impacto": "Alto"
+  },
+  {
+    "id": "plug-06",
+    "nombre": "Carpeta Automática & Gestor de Versionado Forense Inmutable",
+    "version": "v1.5.0",
+    "categoria": "Auditoría Forense",
+    "descripcion": "Archiva automáticamente cada modificación de hallazgo o informe dejando un historial versionado auditable para soporte y peritajes judiciales.",
+    "activo": true,
+    "ultima_actualizacion": "2025-06-18",
+    "mejora_ia": "Trazabilidad criptográfica de cada autor, fecha y motivo de modificación.",
+    "impacto": "Estratégico"
+  }
+]

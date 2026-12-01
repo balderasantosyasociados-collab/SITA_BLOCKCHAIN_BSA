@@ -1,0 +1,14 @@
+{
+  "qualityScores": {
+    "DIM-01": 88,
+    "DIM-02": 72,
+    "DIM-03": 82,
+    "DIM-04": 74,
+    "DIM-05": 65,
+    "DIM-06": 62
+  },
+  "globalScore": 74.25,
+  "appliedImprovements": {},
+  "officialReportAnalysis": null,
+  "persistenceMode": "real_clean"
+}
