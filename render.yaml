@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: basa-radio-ai-backend
+    name: SITA_BLOCKCHAIN_BSA
     env: python
     plan: free
     buildCommand: pip install --upgrade pip && pip install -r requirements.txt
